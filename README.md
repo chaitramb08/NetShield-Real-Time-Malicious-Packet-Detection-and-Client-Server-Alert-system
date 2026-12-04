@@ -1,0 +1,2 @@
+# NetShield-Real-Time-Malicious-Packet-Detection-and-Client-Server-Alert-system
+NetShield is a Java-based real-time malicious packet detection system using socket programming. It enables client-server communication, detects suspicious messages, prevents invalid requests and rate-limit violations, and generates security alerts. It also provides a live dashboard for monitoring network activity, threat analysis, and event logs.
