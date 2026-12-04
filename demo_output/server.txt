@@ -1,0 +1,46 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics
+2026-11-23T10:51:34 | START    | server | NetShield listening on port 5050 (worker threads=10)
+2026-11-23T10:51:36 | CONNECT  | 127.0.0.1:59790 | Client connected
+2026-11-23T10:51:36 | INFO     | 127.0.0.1:59790 | Normal message received
+2026-11-23T10:51:36 | INFO     | 127.0.0.1:59790 | Normal message received
+2026-11-23T10:51:36 | DISCONN  | 127.0.0.1:59790 | Client disconnected, resources released
+2026-11-23T10:51:37 | CONNECT  | 127.0.0.1:59802 | Client connected
+2026-11-23T10:51:37 | ALERT    | 127.0.0.1:59802 | NS-03 Configured suspicious marker detected: CMD_EXEC [HIGH]
+2026-11-23T10:51:37 | ALERT    | 127.0.0.1:59802 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:37 | ALERT    | 127.0.0.1:59802 | NS-03 Configured suspicious marker detected: ADMIN_OVERRIDE [HIGH]
+2026-11-23T10:51:37 | DISCONN  | 127.0.0.1:59802 | Client disconnected, resources released
+2026-11-23T10:51:48 | CONNECT  | 127.0.0.1:54206 | Client connected
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-04 Repeated invalid requests from client (5 in window) [HIGH]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-01 Message format validation failed (MALFORMED) [LOW]
+2026-11-23T10:51:48 | ALERT    | 127.0.0.1:54206 | NS-04 Repeated invalid requests from client (6 in window) [HIGH]
+2026-11-23T10:51:48 | DISCONN  | 127.0.0.1:54206 | Client disconnected, resources released
+2026-11-23T10:51:59 | CONNECT  | 127.0.0.1:57438 | Client connected
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | INFO     | 127.0.0.1:57438 | Normal message received
+2026-11-23T10:51:59 | ALERT    | 127.0.0.1:57438 | NS-05 Request rate exceeded configured limit (21/10s) [MEDIUM]
+2026-11-23T10:51:59 | ALERT    | 127.0.0.1:57438 | NS-05 Request rate exceeded configured limit (22/10s) [MEDIUM]
+2026-11-23T10:51:59 | ALERT    | 127.0.0.1:57438 | NS-05 Request rate exceeded configured limit (23/10s) [MEDIUM]
+2026-11-23T10:51:59 | DISCONN  | 127.0.0.1:57438 | Client disconnected, resources released

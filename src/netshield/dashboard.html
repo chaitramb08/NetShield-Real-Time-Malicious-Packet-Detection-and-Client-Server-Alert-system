@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetShield Security Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+            padding: 30px;
+        }
+
+        header {
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #38bdf8;
+            font-size: 30px;
+        }
+
+        header p {
+            color: #94a3b8;
+            margin-top: 8px;
+        }
+
+        #status {
+            margin-top: 12px;
+            color: #fbbf24;
+            font-size: 14px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: #172033;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #29364d;
+        }
+
+        .card h3 {
+            color: #94a3b8;
+            font-size: 15px;
+        }
+
+        .card h2 {
+            font-size: 35px;
+            margin-top: 15px;
+        }
+
+        .requests h2 {
+            color: #38bdf8;
+        }
+
+        .alerts h2 {
+            color: #f87171;
+        }
+
+        .invalid h2 {
+            color: #fbbf24;
+        }
+
+        .events {
+            background: #172033;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #29364d;
+        }
+
+        .events h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 14px;
+            border-bottom: 1px solid #29364d;
+        }
+
+        th {
+            color: #94a3b8;
+        }
+
+        .REQUEST {
+            color: #38bdf8;
+        }
+
+        .ALERT {
+            color: #f87171;
+        }
+
+        .INVALID {
+            color: #fbbf24;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 15px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🛡️ NetShield Security Dashboard</h1>
+        <p>Real-Time Malicious Packet Detection and Monitoring System</p>
+        <div id="status">Connecting to NetShield server...</div>
+    </header>
+
+    <section class="cards">
+
+        <div class="card requests">
+            <h3>Total Requests</h3>
+            <h2 id="totalRequests">0</h2>
+        </div>
+
+        <div class="card alerts">
+            <h3>Security Alerts</h3>
+            <h2 id="totalAlerts">0</h2>
+        </div>
+
+        <div class="card invalid">
+            <h3>Invalid Messages</h3>
+            <h2 id="invalidMessages">0</h2>
+        </div>
+
+    </section>
+
+    <section class="events">
+        <h2>Recent Security Events</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Event Type</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+
+                <tbody id="eventTable">
+                    <tr>
+                        <td colspan="3">Loading events...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script>
+        async function loadDashboard() {
+
+            const status = document.getElementById("status");
+
+            try {
+                const response = await fetch(
+                    "http://localhost:8080/api/events"
+                );
+
+                if (!response.ok) {
+                    throw new Error("Server returned " + response.status);
+                }
+
+                const data = await response.json();
+
+                document.getElementById("totalRequests").textContent =
+                    data.totalRequests;
+
+                document.getElementById("totalAlerts").textContent =
+                    data.totalAlerts;
+
+                document.getElementById("invalidMessages").textContent =
+                    data.invalidMessages;
+
+                const table = document.getElementById("eventTable");
+
+                table.replaceChildren();
+
+                const recentEvents = data.events.slice(-30).reverse();
+
+                if (recentEvents.length === 0) {
+                    const row = table.insertRow();
+                    const cell = row.insertCell();
+                    cell.colSpan = 3;
+                    cell.textContent = "No events available";
+                }
+
+                recentEvents.forEach(event => {
+
+                    const row = table.insertRow();
+
+                    const timeCell = row.insertCell();
+                    timeCell.textContent = event.time;
+
+                    const typeCell = row.insertCell();
+                    typeCell.textContent = event.type;
+                    typeCell.className = event.type;
+
+                    const detailsCell = row.insertCell();
+                    detailsCell.textContent = event.details;
+
+                });
+
+                status.textContent =
+                    "● Connected | Refreshing every 3 seconds";
+
+                status.style.color = "#4ade80";
+
+            } catch (error) {
+
+                status.textContent =
+                    "● Connection failed: " + error.message;
+
+                status.style.color = "#f87171";
+            }
+        }
+
+        loadDashboard();
+
+        setInterval(loadDashboard, 3000);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+2026-11-25T20:53:54 | START    | server | NetShield listening on port 5000 (worker threads=10)
+2026-11-25T20:54:08 | CONNECT  | /127.0.0.1:50282 | Client connected
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | ALERT    | /127.0.0.1:50282 | Request rate limit exceeded
+2026-11-25T20:54:08 | REQUEST  | /127.0.0.1:50282 | Valid message received
+2026-11-25T20:54:08 | ALERT    | /127.0.0.1:50282 | Request rate limit exceeded
+2026-11-25T20:54:08 | DISCONNECT | /127.0.0.1:50282 | Client disconnected
+2026-11-27T11:57:58 | START | server | NetShield listening on port 5000
+2026-11-27T11:58:39 | CONNECT | /127.0.0.1:59656 | Client connected
+2026-11-27T11:58:39 | REQUEST | /127.0.0.1:59656 | Valid message received
+2026-11-27T11:58:39 | DISCONNECT | /127.0.0.1:59656 | Client disconnected
+2026-11-27T11:58:53 | CONNECT | /127.0.0.1:59657 | Client connected
+2026-11-27T11:58:53 | REQUEST | /127.0.0.1:59657 | Valid message received
+2026-11-27T11:58:53 | DISCONNECT | /127.0.0.1:59657 | Client disconnected
+2026-11-27T11:59:01 | CONNECT | /127.0.0.1:59658 | Client connected
+2026-11-27T11:59:01 | ALERT | /127.0.0.1:59658 | Suspicious keyword detected: malware
+2026-11-27T11:59:01 | DISCONNECT | /127.0.0.1:59658 | Client disconnected
+2026-11-27T11:59:09 | CONNECT | /127.0.0.1:59660 | Client connected
+2026-11-27T11:59:09 | INVALID | /127.0.0.1:59660 | Invalid message: MALFORMED
+2026-11-27T11:59:09 | DISCONNECT | /127.0.0.1:59660 | Client disconnected
+2026-11-27T11:59:21 | CONNECT | /127.0.0.1:59665 | Client connected
+2026-11-27T11:59:21 | INVALID | /127.0.0.1:59665 | Invalid message: MALFORMED
+2026-11-27T11:59:21 | DISCONNECT | /127.0.0.1:59665 | Client disconnected
+2026-11-27T12:00:32 | START | server | NetShield listening on port 5000
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65438 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65438 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65438 | Client disconnected
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65439 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65439 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65439 | Client disconnected
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65440 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65440 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65440 | Client disconnected
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65441 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65441 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65441 | Client disconnected
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65442 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65442 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65442 | Client disconnected
+2026-11-27T12:01:34 | CONNECT | /127.0.0.1:65443 | Client connected
+2026-11-27T12:01:34 | REQUEST | /127.0.0.1:65443 | Valid message received
+2026-11-27T12:01:34 | DISCONNECT | /127.0.0.1:65443 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65444 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65444 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65444 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65445 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65445 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65445 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65446 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65446 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65446 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65447 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65447 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65447 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65449 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65449 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65449 | Client disconnected
+2026-11-27T12:01:35 | CONNECT | /127.0.0.1:65450 | Client connected
+2026-11-27T12:01:35 | REQUEST | /127.0.0.1:65450 | Valid message received
+2026-11-27T12:01:35 | DISCONNECT | /127.0.0.1:65450 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65451 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65451 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65451 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65452 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65452 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65452 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65453 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65453 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65453 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65454 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65454 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65454 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65455 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65455 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65455 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65456 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65456 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65456 | Client disconnected
+2026-11-27T12:01:36 | CONNECT | /127.0.0.1:65457 | Client connected
+2026-11-27T12:01:36 | REQUEST | /127.0.0.1:65457 | Valid message received
+2026-11-27T12:01:36 | DISCONNECT | /127.0.0.1:65457 | Client disconnected
+2026-11-27T12:01:37 | CONNECT | /127.0.0.1:65458 | Client connected
+2026-11-27T12:01:37 | REQUEST | /127.0.0.1:65458 | Valid message received
+2026-11-27T12:01:37 | DISCONNECT | /127.0.0.1:65458 | Client disconnected
+2026-11-27T12:01:37 | CONNECT | /127.0.0.1:65459 | Client connected
+2026-11-27T12:01:37 | REQUEST | /127.0.0.1:65459 | Valid message received
+2026-11-27T12:01:37 | DISCONNECT | /127.0.0.1:65459 | Client disconnected
+2026-11-27T12:01:37 | CONNECT | /127.0.0.1:65460 | Client connected
+2026-11-27T12:01:37 | REQUEST | /127.0.0.1:65460 | Valid message received
+2026-11-27T12:01:37 | DISCONNECT | /127.0.0.1:65460 | Client disconnected
+2026-11-27T12:02:32 | CONNECT | /127.0.0.1:59614 | Client connected
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | ALERT | /127.0.0.1:59614 | Request rate limit exceeded
+2026-11-27T12:02:32 | REQUEST | /127.0.0.1:59614 | Valid message received
+2026-11-27T12:02:32 | ALERT | /127.0.0.1:59614 | Request rate limit exceeded
+2026-11-27T12:02:32 | DISCONNECT | /127.0.0.1:59614 | Client disconnected
+2026-11-27T12:09:15 | START | server | NetShield listening on port 5000
+2026-11-27T12:09:36 | CONNECT | /127.0.0.1:56053 | Client connected
+2026-11-27T12:09:36 | REQUEST | student1 | Valid message received
+2026-11-27T12:09:36 | DISCONNECT | /127.0.0.1:56053 | Client disconnected
+2026-11-27T12:10:06 | CONNECT | /127.0.0.1:61507 | Client connected
+2026-11-27T12:10:06 | ALERT | student2 | Suspicious keyword detected: malware
+2026-11-27T12:10:06 | DISCONNECT | /127.0.0.1:61507 | Client disconnected
+2026-11-27T12:10:13 | CONNECT | /127.0.0.1:61508 | Client connected
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | REQUEST | student4 | Valid message received
+2026-11-27T12:10:13 | ALERT | student4 | Request rate limit exceeded
+2026-11-27T12:10:13 | ALERT | student4 | Request rate limit exceeded
+2026-11-27T12:10:13 | DISCONNECT | /127.0.0.1:61508 | Client disconnected
+2026-11-27T12:10:48 | CONNECT | /127.0.0.1:61510 | Client connected
+2026-11-27T12:10:48 | INVALID | /127.0.0.1:61510 | Invalid message: MALFORMED
+2026-11-27T12:10:48 | DISCONNECT | /127.0.0.1:61510 | Client disconnected
+2026-11-27T12:11:26 | CONNECT | /127.0.0.1:52894 | Client connected
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | ALERT | /127.0.0.1:52894 | Too many invalid requests
+2026-11-27T12:11:26 | INVALID | /127.0.0.1:52894 | Invalid message: MALFORMED
+2026-11-27T12:11:26 | ALERT | /127.0.0.1:52894 | Too many invalid requests
+2026-11-27T12:11:26 | DISCONNECT | /127.0.0.1:52894 | Client disconnected
+2026-11-27T12:42:20 | CONNECT | /127.0.0.1:61932 | Client connected
+2026-11-27T12:42:20 | REQUEST | student6 | Valid message received
+2026-11-27T12:42:20 | DISCONNECT | /127.0.0.1:61932 | Client disconnected
+2026-11-27T12:42:55 | CONNECT | /127.0.0.1:49928 | Client connected
+2026-11-27T12:42:55 | REQUEST | student6 | Valid message received
+2026-11-27T12:42:55 | DISCONNECT | /127.0.0.1:49928 | Client disconnected
+2026-11-27T21:02:58 | START | server | NetShield listening on port 5000
+2026-11-28T11:39:10 | START | server | NetShield listening on port 5000
+2026-11-28T11:41:54 | START | server | NetShield listening on port 5000
+2026-11-28T11:57:15 | START | server | NetShield listening on port 5000
+2026-11-28T12:29:15 | CONNECT | /127.0.0.1:54621 | Client connected
+2026-11-28T12:29:15 | REQUEST | student1 | Valid message received
+2026-11-28T12:29:15 | DISCONNECT | /127.0.0.1:54621 | Client disconnected
+2026-11-28T12:30:04 | CONNECT | /127.0.0.1:61661 | Client connected
+2026-11-28T12:30:04 | ALERT | student2 | Suspicious keyword detected: malware
+2026-11-28T12:30:04 | DISCONNECT | /127.0.0.1:61661 | Client disconnected
+2026-11-28T12:31:23 | CONNECT | /127.0.0.1:51623 | Client connected
+2026-11-28T12:31:23 | INVALID | /127.0.0.1:51623 | Invalid message: MALFORMED
+2026-11-28T12:31:23 | DISCONNECT | /127.0.0.1:51623 | Client disconnected
+2026-11-28T12:32:14 | CONNECT | /127.0.0.1:57615 | Client connected
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | REQUEST | student4 | Valid message received
+2026-11-28T12:32:14 | ALERT | student4 | Request rate limit exceeded
+2026-11-28T12:32:14 | ALERT | student4 | Request rate limit exceeded
+2026-11-28T12:32:14 | DISCONNECT | /127.0.0.1:57615 | Client disconnected

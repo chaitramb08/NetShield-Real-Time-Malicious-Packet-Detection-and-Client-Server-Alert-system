@@ -1,0 +1,35 @@
+=== NetShield functional test run ===
+TC-01  Server started on port 5050                expected=port accepts TCP       actual=connected                    PASS
+TC-02  Connect one valid client                   expected=connection accepted    actual=connected                    PASS
+TC-03  Normal text message                        expected=STATUS=OK              actual=STATUS=OK;MESSAGE=Received   PASS
+TC-04  Empty and malformed messages               expected=ALERT NS-01 (x2)       actual=NS-01,NS-01                  PASS
+TC-05  Message above 1024-char limit              expected=ALERT NS-02, no crash  actual=NS-02/alive                  PASS
+TC-06  Suspicious marker CMD_EXEC                 expected=ALERT NS-03            actual=NS-03                        PASS
+TC-07  6 consecutive invalid requests             expected=NS-04 from 5th request actual=NS-04 first at #5            PASS
+TC-08  25 rapid valid requests in <10 s           expected=NS-05 from 21st request actual=NS-05 first at #21           PASS
+TC-09  10 simultaneous clients x 10 messages      expected=10/10 sessions OK      actual=10/10 sessions OK            PASS
+TC-10  Abrupt client disconnect, then new client  expected=server keeps serving   actual=STATUS=OK;MESSAGE=Received   PASS
+
+=== Labelled detection set ===
+Messages: 75  TP=29 FP=2 FN=4 TN=40
+Precision=0.935 Recall=0.879 F1=0.906 Accuracy=0.920
+CAT normal total=40 flagged=0
+CAT benign-lookalike total=2 flagged=2
+CAT marker total=12 flagged=12
+CAT marker-lowercase total=4 flagged=4
+CAT malformed total=6 flagged=6
+CAT oversized total=4 flagged=4
+CAT empty total=3 flagged=3
+CAT obfuscated-marker total=4 flagged=0
+
+=== Response time ===
+LAT samples=450 avg=0.337 ms median=0.059 ms p95=1.481 ms max=6.009 ms
+
+=== Throughput ===
+THR clients=1 responses=1200 failed=0 mean_throughput=11202 msg/s
+THR clients=5 responses=6000 failed=0 mean_throughput=17512 msg/s
+THR clients=10 responses=12000 failed=0 mean_throughput=30939 msg/s
+THR clients=25 responses=30000 failed=0 mean_throughput=58134 msg/s
+THR clients=50 responses=60000 failed=0 mean_throughput=53949 msg/s
+
+SUMMARY passed=10/10

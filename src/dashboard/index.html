@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetShield | Security Operations Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">🛡</div>
+            <div>
+                <h2>NetShield</h2>
+                <span>SECURITY CENTER</span>
+            </div>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="nav-link active" data-page="dashboard">
+                <span>▦</span> Dashboard
+            </a>
+            <a href="#network" class="nav-link" data-page="network">
+                <span>◈</span> Network Activity
+            </a>
+            <a href="#threats" class="nav-link" data-page="threats">
+                <span>⚠</span> Threat Analysis
+            </a>
+            <a href="#logs" class="nav-link" data-page="logs">
+                <span>▤</span> Event Logs
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="server-box">
+                <span class="online-dot"></span>
+                <div>
+                    <strong>Monitoring System</strong>
+                    <small id="sidebarStatus">Connecting...</small>
+                </div>
+            </div>
+            <p>NetShield v1.0.0</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">SECURITY CENTER / <span id="breadcrumbPage">DASHBOARD</span></p>
+                <h1 id="pageTitle">Security Dashboard</h1>
+                <p class="subtitle" id="pageDescription">
+                    Real-time network security monitoring and threat detection.
+                </p>
+            </div>
+
+            <div class="topbar-right">
+                <div class="live-badge">
+                    <span class="online-dot"></span>
+                    LIVE MONITORING
+                </div>
+                <div class="clock-box">
+                    <span>LOCAL TIME</span>
+                    <strong id="clock">--:--:--</strong>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD PAGE -->
+        <section class="page active" id="dashboard">
+
+            <div class="section-heading">
+                <div>
+                    <h2>System Overview</h2>
+                    <p>Current network security statistics</p>
+                </div>
+                <span id="connectionStatus" class="connection-status">
+                    ● CONNECTING
+                </span>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card blue">
+                    <div class="stat-top">
+                        <span>Total Requests</span>
+                        <span class="stat-icon">⇄</span>
+                    </div>
+                    <h2 id="totalRequests">0</h2>
+                    <small>Total messages received</small>
+                </div>
+
+                <div class="stat-card green">
+                    <div class="stat-top">
+                        <span>Processed Requests</span>
+                        <span class="stat-icon">✓</span>
+                    </div>
+                    <h2 id="safeRequests">0</h2>
+                    <small>Requests received by server</small>
+                </div>
+
+                <div class="stat-card red">
+                    <div class="stat-top">
+                        <span>Security Alerts</span>
+                        <span class="stat-icon">⚠</span>
+                    </div>
+                    <h2 id="totalAlerts">0</h2>
+                    <small>Suspicious activity detected</small>
+                </div>
+
+                <div class="stat-card yellow">
+                    <div class="stat-top">
+                        <span>Invalid Messages</span>
+                        <span class="stat-icon">⊘</span>
+                    </div>
+                    <h2 id="invalidMessages">0</h2>
+                    <small>Malformed requests</small>
+                </div>
+
+            </div>
+
+            <div class="dashboard-grid">
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Server Information</h3>
+                            <p>Current monitoring configuration</p>
+                        </div>
+                        <span class="panel-tag">SYSTEM</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Server Port</span>
+                        <strong>5000</strong>
+                    </div>
+                    <div class="info-row">
+                        <span>Server Technology</span>
+                        <strong>Java TCP</strong>
+                    </div>
+                    <div class="info-row">
+                        <span>Dashboard API</span>
+                        <strong id="apiStatusText">Checking...</strong>
+                    </div>
+                    <div class="info-row">
+                        <span>Monitoring</span>
+                        <strong class="success-text">Active</strong>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Security Summary</h3>
+                            <p>Current detected threats</p>
+                        </div>
+                        <span class="panel-tag">SUMMARY</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <span class="summary-dot red-dot"></span>
+                        <span>Malicious Payloads</span>
+                        <strong id="dashboardMalware">0</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-dot orange-dot"></span>
+                        <span>Rate Limit Violations</span>
+                        <strong id="dashboardRate">0</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-dot yellow-dot"></span>
+                        <span>Malformed Messages</span>
+                        <strong id="dashboardMalformed">0</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="panel event-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recent Security Events</h3>
+                        <p>Latest activity received from the Java server</p>
+                    </div>
+                    <button class="text-button" data-go="logs">View All Events →</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TIME</th>
+                                <th>EVENT TYPE</th>
+                                <th>EVENT DETAILS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dashboardRecentEvents">
+                            <tr><td colspan="3" class="empty">Waiting for events...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- NETWORK ACTIVITY PAGE -->
+        <section class="page" id="network">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Network Activity</h2>
+                    <p>Monitor incoming network requests and traffic patterns.</p>
+                </div>
+                <span class="panel-tag">LIVE DATA</span>
+            </div>
+
+            <div class="stats-grid three-cards">
+                <div class="stat-card blue">
+                    <div class="stat-top"><span>Total Requests</span><span>⇄</span></div>
+                    <h2 id="networkRequests">0</h2>
+                    <small>All incoming messages</small>
+                </div>
+                <div class="stat-card green">
+                    <div class="stat-top"><span>Processed Requests</span><span>✓</span></div>
+                    <h2 id="networkProcessed">0</h2>
+                    <small>Messages received by server</small>
+                </div>
+                <div class="stat-card yellow">
+                    <div class="stat-top"><span>Invalid Requests</span><span>⊘</span></div>
+                    <h2 id="networkInvalid">0</h2>
+                    <small>Malformed messages</small>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Network Traffic Analytics</h3>
+                        <p>Request frequency grouped by minute</p>
+                    </div>
+                    <span class="panel-tag">REAL-TIME</span>
+                </div>
+                <div class="chart-container network-chart">
+                    <canvas id="trafficChart"></canvas>
+                </div>
+            </div>
+
+            <div class="panel network-info">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Network Configuration</h3>
+                        <p>Server connection information</p>
+                    </div>
+                </div>
+                <div class="info-row"><span>Protocol</span><strong>TCP</strong></div>
+                <div class="info-row"><span>Server Port</span><strong>5000</strong></div>
+                <div class="info-row"><span>Backend</span><strong>Java Socket Programming</strong></div>
+                <div class="info-row"><span>Dashboard API</span><strong>localhost:8080</strong></div>
+            </div>
+
+        </section>
+
+        <!-- THREAT ANALYSIS PAGE -->
+        <section class="page" id="threats">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Threat Analysis</h2>
+                    <p>Identify and monitor suspicious network activity.</p>
+                </div>
+                <span class="panel-tag">SECURITY MONITOR</span>
+            </div>
+
+            <div class="stats-grid three-cards">
+                <div class="stat-card red">
+                    <div class="stat-top"><span>Security Alerts</span><span>⚠</span></div>
+                    <h2 id="threatTotalAlerts">0</h2>
+                    <small>Detected security alerts</small>
+                </div>
+                <div class="stat-card yellow">
+                    <div class="stat-top"><span>Invalid Messages</span><span>⊘</span></div>
+                    <h2 id="threatInvalid">0</h2>
+                    <small>Malformed incoming messages</small>
+                </div>
+                <div class="stat-card orange">
+                    <div class="stat-top"><span>Malicious Payloads</span><span>!</span></div>
+                    <h2 id="threatMalware">0</h2>
+                    <small>Suspicious keyword detections</small>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Threat Categories</h3>
+                        <p>Breakdown of detected security events</p>
+                    </div>
+                    <span class="panel-tag">DETECTION</span>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-symbol red-symbol">!</div>
+                    <div>
+                        <strong>Malicious Payloads</strong>
+                        <small>Suspicious keyword detection</small>
+                    </div>
+                    <strong id="malwareCount">0</strong>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-symbol orange-symbol">↯</div>
+                    <div>
+                        <strong>Rate Limit Violations</strong>
+                        <small>Excessive client requests</small>
+                    </div>
+                    <strong id="rateCount">0</strong>
+                </div>
+
+                <div class="threat-item">
+                    <div class="threat-symbol yellow-symbol">⊘</div>
+                    <div>
+                        <strong>Malformed Messages</strong>
+                        <small>Invalid incoming messages</small>
+                    </div>
+                    <strong id="malformedCount">0</strong>
+                </div>
+            </div>
+
+            <div class="panel event-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recent Security Alerts</h3>
+                        <p>Alert events detected by NetShield</p>
+                    </div>
+                    <button class="text-button" data-go="logs">View Event Logs →</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TIME</th>
+                                <th>EVENT TYPE</th>
+                                <th>EVENT DETAILS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="threatEventTable">
+                            <tr><td colspan="3" class="empty">No alerts available</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- EVENT LOGS PAGE -->
+        <section class="page" id="logs">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Security Event Logs</h2>
+                    <p>Review and search recorded network security events.</p>
+                </div>
+                <span class="panel-tag">EVENT HISTORY</span>
+            </div>
+
+            <div class="stats-grid three-cards">
+                <div class="stat-card blue">
+                    <div class="stat-top"><span>Total Events</span><span>▤</span></div>
+                    <h2 id="logTotal">0</h2>
+                    <small>Events received from API</small>
+                </div>
+                <div class="stat-card red">
+                    <div class="stat-top"><span>Alerts</span><span>⚠</span></div>
+                    <h2 id="logAlerts">0</h2>
+                    <small>Security alert events</small>
+                </div>
+                <div class="stat-card yellow">
+                    <div class="stat-top"><span>Invalid Events</span><span>⊘</span></div>
+                    <h2 id="logInvalid">0</h2>
+                    <small>Invalid message events</small>
+                </div>
+            </div>
+
+            <div class="panel event-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Complete Event History</h3>
+                        <p>Latest 100 events from the dashboard API</p>
+                    </div>
+                    <span class="live-badge">
+                        <span class="online-dot"></span> AUTO REFRESH
+                    </span>
+                </div>
+
+                <div class="log-controls">
+                    <input type="text" id="logSearch" placeholder="Search event details...">
+
+                    <select id="eventFilter">
+                        <option value="ALL">All Events</option>
+                        <option value="REQUEST">Requests</option>
+                        <option value="ALERT">Security Alerts</option>
+                        <option value="INVALID">Invalid Messages</option>
+                    </select>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>TIME</th>
+                                <th>EVENT TYPE</th>
+                                <th>EVENT DETAILS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="eventTable">
+                            <tr><td colspan="3" class="empty">Loading event logs...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="log-note" id="logCount">Showing 0 events</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <span>NETSHIELD</span>
+            Real-Time Network Security Monitoring System
+            <span class="footer-right">JAVA TCP SERVER · PORT 5000</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
